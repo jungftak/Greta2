@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Greta Thunberg: Annotated Biography</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #f5f5f0;
+      color: #1a1a1a;
+      line-height: 1.78;
+    }
+
+    /* ── PAGE HEADER ── */
+    .page-header {
+      background: linear-gradient(135deg, #1e3a5f, #2d5986);
+      color: white;
+      padding: 18px 24px;
+      text-align: center;
+    }
+    .page-header h1 { font-size: 1.2rem; font-family: Arial, sans-serif; margin-bottom: 4px; }
+    .page-header p  { font-size: 0.82rem; opacity: 0.85; font-family: Arial, sans-serif; }
+
+    /* ── LEGEND ── */
+    .legend {
+      background: white;
+      border-bottom: 2px solid #e2e8f0;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 14px;
+      align-items: center;
+    }
+    .legend-title { font-weight: bold; font-size: 0.78rem; color: #333; font-family: Arial, sans-serif; }
+    .legend-item  { display: flex; align-items: center; gap: 5px; font-size: 0.73rem; font-family: Arial, sans-serif; color: #444; }
+    .legend-swatch { width: 14px; height: 14px; border-radius: 3px; flex-shrink: 0; }
+
+    /* ── ARTICLE ── */
+    .article-wrap {
+      max-width: 820px;
+      margin: 28px auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 22px rgba(0,0,0,0.10);
+      padding: 44px 50px;
+    }
+    .article-title {
+      font-family: Impact, 'Arial Black', Arial, sans-serif;
+      font-size: 2.1rem;
+      text-transform: uppercase;
+      text-align: center;
+      letter-spacing: 1.5px;
+      margin-bottom: 4px;
+    }
+    .article-source {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #777;
+      font-style: italic;
+      margin-bottom: 28px;
+    }
+
+    /* ── HEADINGS ── */
+    .sec-head {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 1.0rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin: 30px 0 11px;
+      padding-bottom: 4px;
+      border-bottom: 2px solid #1a1a1a;
+    }
+    .sec-head.highlight { border-bottom: 3px solid; cursor: pointer; }
+
+    p { margin-bottom: 14px; }
+    b { font-weight: bold; }
+
+    /* ── HIGHLIGHTS ── */
+    .highlight {
+      cursor: pointer;
+      border-radius: 3px;
+      padding: 1px 2px;
+      border-bottom: 2.5px solid transparent;
+      transition: opacity 0.15s;
+    }
+    .highlight:hover { opacity: 0.72; }
+
+    .hl-lead     { background: #FEF9C3; border-color: #D97706; }
+    .hl-trans    { background: #DBEAFE; border-color: #3B82F6; }
+    .hl-ending   { background: #EDE9FE; border-color: #7C3AED; }
+    .hl-org      { background: #DCFCE7; border-color: #16A34A; }
+    .hl-ef       { background: #FFEDD5; border-color: #EA580C; }
+    .hl-eq       { background: #FFE4E6; border-color: #E11D48; }
+    .hl-vocab    { background: #CCFBF1; border-color: #0D9488; }
+    .hl-teach    { background: #E0F2FE; border-color: #0284C7; }
+    .hl-fig      { background: #FAE8FF; border-color: #A21CAF; }
+    .hl-grammar  { background: #F1F5F9; border-color: #64748B; }
+
+    /* ── AWARDS LIST ── */
+    .awards { list-style: none; padding: 0; margin: 8px 0 14px 6px; }
+    .awards li { padding: 3px 0 3px 18px; position: relative; }
+    .awards li::before { content: "●"; position: absolute; left: 0; }
+
+    /* ── GLOSSARY TABLE ── */
+    .gloss { width: 100%; border-collapse: collapse; font-size: 0.87rem; margin-top: 10px; }
+    .gloss td, .gloss th { border: 1px solid #ccc; padding: 8px 12px; vertical-align: top; }
+    .gloss th { background: #f0f0f0; font-weight: bold; font-family: Arial, sans-serif; }
+    .gloss tr:nth-child(even) { background: #fafafa; }
+
+    /* ── MODAL OVERLAY ── */
+    .overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.52);
+      z-index: 3000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .overlay.open { display: flex; }
+
+    /* ── MODAL BOX ── */
+    .modal {
+      background: white;
+      border-radius: 12px;
+      max-width: 560px;
+      width: 100%;
+      box-shadow: 0 28px 70px rgba(0,0,0,0.32);
+      overflow: hidden;
+      animation: popIn .18s ease;
+    }
+    @keyframes popIn {
+      from { opacity:0; transform: scale(.94) translateY(-8px); }
+      to   { opacity:1; transform: scale(1)  translateY(0); }
+    }
+
+    .modal-head {
+      padding: 16px 18px 14px;
+      border-bottom: 1px solid #e5e7eb;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .modal-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 0.67rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-family: Arial, sans-serif;
+      margin-bottom: 7px;
+    }
+    .modal-cl-label {
+      font-size: 0.68rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #9CA3AF;
+      font-family: Arial, sans-serif;
+      margin-bottom: 4px;
+    }
+    .modal-cl-text {
+      font-family: Arial, sans-serif;
+      font-size: 0.87rem;
+      color: #111;
+      line-height: 1.45;
+    }
+    .modal-x {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.1rem;
+      color: #9CA3AF;
+      padding: 2px 5px;
+      border-radius: 5px;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .modal-x:hover { background: #f3f4f6; color: #374151; }
+
+    .modal-body { padding: 14px 18px 20px; }
+    .modal-sec  { margin-bottom: 14px; }
+    .modal-sec:last-child { margin-bottom: 0; }
+    .modal-sec-label {
+      font-size: 0.67rem;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #9CA3AF;
+      font-family: Arial, sans-serif;
+      margin-bottom: 6px;
+    }
+    .modal-quote-box {
+      background: #f8fafc;
+      border-left: 3px solid #cbd5e1;
+      padding: 9px 12px;
+      font-style: italic;
+      font-size: 0.88rem;
+      color: #374151;
+      border-radius: 0 5px 5px 0;
+      line-height: 1.55;
+    }
+    .modal-expl {
+      font-family: Arial, sans-serif;
+      font-size: 0.86rem;
+      color: #374151;
+      line-height: 1.6;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 640px) {
+      .article-wrap { margin: 12px; padding: 20px 16px; border-radius: 8px; }
+      .article-title { font-size: 1.45rem; }
+      .legend { padding: 10px 14px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- PAGE HEADER -->
+<div class="page-header">
+  <h1>📚 Annotated Biography — Biographies Checklist Explorer</h1>
+  <p>Click any <strong>highlighted</strong> passage to see which checklist item it demonstrates.</p>
+</div>
+
+<!-- LEGEND -->
+<div class="legend">
+  <span class="legend-title">KEY:&nbsp;</span>
+  <div class="legend-item"><div class="legend-swatch" style="background:#FEF9C3;border:1.5px solid #D97706;"></div>Lead</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#DBEAFE;border:1.5px solid #3B82F6;"></div>Transitions</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#EDE9FE;border:1.5px solid #7C3AED;"></div>Ending</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#DCFCE7;border:1.5px solid #16A34A;"></div>Organisation</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#FFEDD5;border:1.5px solid #EA580C;"></div>Elaboration: Facts &amp; Dates</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#FFE4E6;border:1.5px solid #E11D48;"></div>Elaboration: Quotes</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#CCFBF1;border:1.5px solid #0D9488;"></div>Craft: Vocabulary</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#E0F2FE;border:1.5px solid #0284C7;"></div>Craft: Teaching Tone</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#FAE8FF;border:1.5px solid #A21CAF;"></div>Craft: Figurative Language</div>
+  <div class="legend-item"><div class="legend-swatch" style="background:#F1F5F9;border:1.5px solid #64748B;"></div>Grammar: Past Tense</div>
+</div>
+
+<!-- ARTICLE -->
+<div class="article-wrap">
+  <h1 class="article-title">Greta Thunberg: A Voice for the Planet</h1>
+  <p class="article-source">(Adapted from kids.britannica.com and natgeokids.com 2026)</p>
+
+  <!-- INTRODUCTION -->
+  <h2 class="sec-head highlight hl-org"
+      data-cat="Structure → Organisation"
+      data-cl="I grouped information into sections and wrote in focused paragraphs. Each section focused on one topic or aspect of the person's life. I used headings and subheadings."
+      data-quote="INTRODUCTION (section heading)"
+      data-expl="The writer uses a bold, uppercase heading to signal the start of a new section. Each heading in this biography labels a different topic or phase of Greta's life, making it easy for readers to navigate. Organising writing into clearly labelled sections is an important feature of effective non-fiction.">
+    Introduction
+  </h2>
+
+  <p>
+    <span class="highlight hl-lead"
+        data-cat="Structure → Lead"
+        data-cl="I hooked in my readers and let them know that I would teach them different things about a person."
+        data-quote="Have you ever felt so strongly about something that you simply had to speak up? Imagine being just fifteen years old and deciding to challenge the most powerful leaders in the world."
+        data-expl="The writer opens with a rhetorical question addressed directly to the reader, then invites them to imagine a scenario. These two techniques — a personal question and an imaginative challenge — are classic 'hook' strategies. They pull readers in emotionally before the subject has even been named. This is a strong example of an engaging lead.">Have you ever felt so strongly about something that you simply had to speak up? Imagine being just fifteen years old and deciding to challenge the most powerful leaders in the world.</span>
+    This is the remarkable story of Greta Thunberg, a young Swedish activist who turned one small act of protest into a global movement for climate change. From sitting alone on a pavement to inspiring millions, Greta's journey will teach you about courage, determination, and the power of believing that no one is too small to make a difference.
+  </p>
+
+  <!-- EARLY LIFE -->
+  <h2 class="sec-head highlight hl-org"
+      data-cat="Structure → Organisation"
+      data-cl="I grouped information into sections and wrote in focused paragraphs. Each section focused on one topic or aspect of the person's life. I used headings and subheadings."
+      data-quote="EARLY LIFE (section heading)"
+      data-expl="The 'Early Life' heading groups all the information about Greta's childhood, family, and the experiences that shaped her into one focused section. By clustering related ideas under a single heading, the writer makes the biography easy to navigate and ensures each section has a clear, unified purpose.">
+    Early Life
+  </h2>
+
+  <p>
+    <span class="highlight hl-grammar"
+        data-cat="Language Conventions → Grammar"
+        data-cl="I wrote in the past tense when describing events in the person's life and kept my tenses consistent."
+        data-quote="Greta Thunberg was born on 3rd January 2003 in Stockholm, the capital city of Sweden. She grew up with her parents and her younger sister, Beata. When Greta was about eight years old, her teacher showed the class videos about climate change."
+        data-expl="These three sentences all use consistent past tense verbs: 'was born', 'grew up', 'was', 'showed'. When writing about events in a person's life, past tense is the correct choice. Notice that the tense does not switch back and forth — keeping tense consistent throughout prevents confusion and shows control of grammar.">Greta Thunberg was born on 3rd January 2003 in Stockholm, the capital city of Sweden. She grew up with her parents and her younger sister, Beata. When Greta was about eight years old, her teacher showed the class videos about climate change.</span>
+    From this she learned about how the Earth's temperature is rising because of pollution and the burning of
+    <span class="highlight hl-vocab"
+        data-cat="Development → Craft: Vocabulary"
+        data-cl="I wrote like an expert by using specific vocabulary. I repeated key words throughout my biography to help my reader become an expert too."
+        data-quote="...the burning of fossil fuels"
+        data-expl="'Fossil fuels' is subject-specific, expert vocabulary. In the original text it is bolded to signal its importance, and it reappears in the glossary at the end. Using precise technical terms — and making sure readers understand them — is what writing 'like an expert' looks like. Bolding the word and defining it in a glossary are two techniques that help the reader become an expert too."><b>fossil fuels</b></span>.
+    While many of her classmates were able to move on with their day, Greta could not stop thinking about what she had seen. Images of plastic polluting the oceans and polar bears struggling to survive stayed in her mind long after the lesson ended.
+  </p>
+
+  <p>
+    During her childhood, Greta was diagnosed with Asperger syndrome, which is a form of autism.
+    <span class="highlight hl-teach"
+        data-cat="Development → Craft: Teaching Tone"
+        data-cl="I used a teaching tone. To do so, I may have used phrases such as 'that means…', 'what that really means is…', and 'let me explain…'"
+        data-quote="This is a neurodevelopmental condition that affects how a person communicates and experiences the world around them."
+        data-expl="After introducing 'Asperger syndrome', the writer immediately explains it using the phrase 'This is a...'. This works exactly like saying 'that means...' — the writer anticipates that some readers won't know the term and steps into the role of teacher to explain it in plain language. Defining terms mid-text like this is a hallmark of teaching tone in non-fiction writing.">This is a <b>neurodevelopmental</b> condition that affects how a person communicates and experiences the world around them.</span>
+    However, Greta does not see her autism as a weakness. In fact,
+    <span class="highlight hl-fig"
+        data-cat="Development → Craft: Figurative Language"
+        data-cl="When possible, I chose interesting comparisons and used figurative language to clarify my points."
+        data-quote="she calls it her 'superpower' because it helps her focus deeply on what matters most to her"
+        data-expl="Calling autism a 'superpower' is a vivid comparison that reframes something often seen as a challenge into something positive. This figurative language is far more engaging than simply writing 'her autism helps her concentrate'. It also communicates Greta's perspective powerfully and memorably, which is exactly what figurative language is for.">she calls it her "superpower" because it helps her focus deeply on what matters most to her</span>.
+    <span class="highlight hl-trans"
+        data-cat="Structure → Transitions"
+        data-cl="I connected different pieces of information, using transition words and phrases like 'before', 'later', 'next', 'after a few years', 'as a result', 'because of this', 'for example', and 'moreover'."
+        data-quote="As a result of her growing concern for the planet, Greta became a vegan and refused to travel by aeroplane because planes produce large amounts of the gases that contribute to climate change."
+        data-expl="'As a result of' is a cause-and-effect transition. It links Greta's emotional response to climate change (the cause) with her lifestyle decisions (the effect). Cause-and-effect transitions like this make writing flow logically and show readers the connection between ideas, rather than just presenting facts side by side.">As a result of her growing concern for the planet, Greta became a <b>vegan</b> and refused to travel by aeroplane because planes produce large amounts of the gases that contribute to climate change.</span>
+  </p>
+
+  <!-- TAKING ACTION -->
+  <h2 class="sec-head highlight hl-org"
+      data-cat="Structure → Organisation"
+      data-cl="I grouped information into sections and wrote in focused paragraphs. Each section focused on one topic or aspect of the person's life. I used headings and subheadings."
+      data-quote="TAKING ACTION: THE SCHOOL STRIKE (section heading with subtitle)"
+      data-expl="This heading uses both a main title ('Taking Action') and a subtitle ('The School Strike'). This two-part structure gives the reader extra information about what the section covers. Using a subtitle is an organisational technique that shows the writer has thought carefully about how to group and label their ideas.">
+    Taking Action: The School Strike
+  </h2>
+
+  <p>
+    By age eleven, Greta passionately advocated for the environment, but felt personal changes were insufficient.
+    <span class="highlight hl-teach"
+        data-cat="Development → Craft: Teaching Tone"
+        data-cl="I used a teaching tone. To do so, I may have used phrases such as 'that means…', 'what that really means is…', and 'let me explain…'"
+        data-quote="An advocate is someone who speaks up and takes action to support a cause they believe in."
+        data-expl="This is a clear example of teaching tone. The writer uses the word 'advocated', then immediately defines 'advocate' in the very next sentence. This mirrors saying 'that means...' — the writer assumes the reader may not know the word and explains it plainly. This technique helps make the biography accessible to all readers without interrupting the flow.">An advocate is someone who speaks up and takes action to support a cause they believe in.</span>
+    <span class="highlight hl-ef"
+        data-cat="Development → Elaboration: Facts &amp; Dates"
+        data-cl="I included different kinds of facts and details, such as numbers, dates, names, examples, and quotes."
+        data-quote="In August 2018, she began a solo school strike outside the Swedish parliament with a sign: 'School Strike for Climate'. Initially alone, she was soon joined by others—first one, then hundreds, then thousands."
+        data-expl="This passage packs in multiple types of specific detail: an exact date ('August 2018'), a named location ('Swedish parliament'), the precise words on her sign, and numbers that show dramatic growth ('first one, then hundreds, then thousands'). Specific facts like these make writing feel authoritative and bring events to life in a way that vague language never could.">In August 2018, she began a solo school strike outside the Swedish parliament with a sign: 'School Strike for Climate'. Initially alone, she was soon joined by others—first one, then hundreds, then thousands.</span>
+    <span class="highlight hl-trans"
+        data-cat="Structure → Transitions"
+        data-cl="I connected different pieces of information, using transition words and phrases like 'before', 'later', 'next', 'after a few years', 'as a result', 'because of this', 'for example', and 'moreover'."
+        data-quote="After the elections, she continued striking every Friday, inspiring the global #FridaysForFuture movement."
+        data-expl="'After the elections' is a time-based transition phrase. It tells the reader when the next event occurred and connects the Swedish election (the trigger) to Greta's decision to keep striking (the outcome). Time transitions like 'after', 'before', 'later', and 'next' are essential for moving a biography forward in an organised, chronological way.">After the elections, she continued striking every Friday, inspiring the global #FridaysForFuture movement.</span>
+    <span class="highlight hl-fig"
+        data-cat="Development → Craft: Figurative Language"
+        data-cl="When possible, I chose interesting comparisons and used figurative language to clarify my points."
+        data-quote="Her quiet, solitary protest ignited a movement spanning continents."
+        data-expl="The verb 'ignited' is a metaphor — it compares Greta's protest to a spark that started a fire. The contrast between 'quiet, solitary' and 'a movement spanning continents' makes the transformation feel dramatic and vivid. Saying 'started a movement' would be much weaker. Choosing one powerful figurative word like 'ignited' can transform an ordinary sentence into a memorable one.">Her quiet, solitary protest ignited a movement spanning continents.</span>
+  </p>
+
+  <!-- CHALLENGES -->
+  <h2 class="sec-head">Challenges and Obstacles</h2>
+
+  <p>
+    Greta Thunberg's <b>activism</b> began with a difficult personal struggle: she became so distressed by climate change that she temporarily stopped speaking. Navigating the world with Asperger syndrome made this period, and her subsequent role as a young autistic activist on the global stage, especially challenging. She faced immense pressure, with some politicians and public figures criticizing her and unfairly focusing on her neurodiversity.
+    <span class="highlight hl-trans"
+        data-cat="Structure → Transitions"
+        data-cl="I connected different pieces of information, using transition words and phrases like 'before', 'later', 'next', 'after a few years', 'as a result', 'because of this', 'for example', and 'moreover'."
+        data-quote="Despite this, Greta showed remarkable resilience, remaining calm, determined, and always supporting her arguments with facts and science."
+        data-expl="'Despite this' is a contrast transition. After explaining the pressure and criticism Greta faced, the writer pivots using 'Despite this' to show how she responded. Contrast transitions like 'despite', 'however', and 'nevertheless' connect opposing ideas smoothly and show the reader both sides of a situation — in this case, challenge followed by strength.">Despite this, Greta showed remarkable <b>resilience</b>, remaining calm, determined, and always supporting her arguments with facts and science.</span>
+    <span class="highlight hl-eq"
+        data-cat="Development → Elaboration: Quotes"
+        data-cl="I included different kinds of facts and details, such as numbers, dates, names, examples, and quotes."
+        data-quote="We can't just continue living as if there was no tomorrow, because there is a tomorrow."
+        data-expl="Using a direct quote is one of the most powerful elaboration tools in biography writing. This quote gives readers Greta's exact words, spoken directly to world leaders, which makes the biography feel authentic and alive. The checklist asks writers to include quotes as one of the key types of detail — a good, well-chosen quote lets the subject speak for themselves and shows the reader who they really are.">She once told world leaders, "We can't just continue living as if there was no tomorrow, because there is a tomorrow."</span>
+    As she grew, her protest actions sometimes resulted in legal conflict, such as being charged in 2023 for disobeying a police order during a climate protest in Malmö, Sweden. These experiences showed that standing up for one's beliefs can sometimes come with difficult consequences, but Greta was willing to accept them.
+  </p>
+
+  <!-- ACHIEVEMENTS -->
+  <h2 class="sec-head">Achievements and Recognition</h2>
+
+  <p>
+    Greta's courage earned her recognition from leaders and organisations around the world. In August 2019, she travelled from Plymouth in the United Kingdom to New York City aboard a wind and solar-powered sailing boat. The journey took fifteen days! She made this extraordinary trip to address the United Nations Climate Action Summit, where she delivered one of her most powerful speeches. Looking directly at the world leaders in the room,
+    <span class="highlight hl-eq"
+        data-cat="Development → Elaboration: Quotes"
+        data-cl="I included different kinds of facts and details, such as numbers, dates, names, examples, and quotes."
+        data-quote="You have stolen my dreams and my childhood with your empty words."
+        data-expl="This is arguably the most powerful quote in the entire biography. Rather than paraphrasing what Greta said, the writer chose to include her exact words. Direct quotes — especially emotionally charged, historically significant ones like this — give a biography real impact. They let the subject speak to the reader directly and show the reader exactly who this person is and what they stand for.">she declared, "You have stolen my dreams and my childhood with your empty words."</span>
+    It was a moment that people around the globe would never forget.
+  </p>
+
+  <p>As a result of her efforts, Greta received many notable awards and honours:</p>
+  <ul class="awards">
+    <li>
+      <span class="highlight hl-ef"
+          data-cat="Development → Elaboration: Facts &amp; Dates"
+          data-cl="I included different kinds of facts and details, such as numbers, dates, names, examples, and quotes."
+          data-quote="2019: Named Time magazine's Person of the Year (the youngest individual ever to receive this title)."
+          data-expl="This single line is a concentrated example of factual elaboration: a specific year ('2019'), an official, named award ('Person of the Year'), the publication's name ('Time magazine'), and a record-breaking detail ('the youngest individual ever'). The checklist asks writers to include numbers, dates, and names — this bullet point does all three at once. Specific, verifiable facts like these build the writer's authority and make the biography genuinely informative."><b>2019</b>: Named <em>Time</em> magazine's <b>Person of the Year</b> (the youngest individual ever to receive this title).</span>
+    </li>
+    <li><b>2019</b>: Awarded Amnesty International's <b>Ambassador of Conscience Award</b>.</li>
+    <li><b>2019 to 2023</b>: Nominated for the <b>Nobel Peace Prize</b> every single year.</li>
+    <li><b>2019</b>: Her speeches were collected and published in a book called <em>No One Is Too Small to Make a Difference</em>.</li>
+  </ul>
+
+  <p>After years of balancing activism with her studies, Greta graduated from high school in June 2023 and later began a degree at Stockholm University, showing the world that she could fight for the planet and pursue her education at the same time.</p>
+
+  <!-- LEGACY -->
+  <h2 class="sec-head">Legacy and Impact</h2>
+
+  <p>
+    Greta Thunberg's impact on the world has been truly extraordinary.
+    <span class="highlight hl-ef"
+        data-cat="Development → Elaboration: Facts &amp; Dates"
+        data-cl="I included different kinds of facts and details, such as numbers, dates, names, examples, and quotes."
+        data-quote="Over 1.6 million people from 125 countries took part. Later that September, millions more marched in climate strikes across more than 160 countries, on all seven continents."
+        data-expl="Statistics are some of the most powerful factual details available to a writer. Rather than simply writing 'many people marched', the writer gives precise figures: '1.6 million people', '125 countries', '160 countries', 'all seven continents'. The specificity here is striking — it makes the scale of Greta's impact feel real and verifiable. This is exactly what the checklist means by including 'numbers' as a type of detail.">In March 2019, inspired by her strike, climate campaigners organised the first Global Strike for Climate. Over 1.6 million people from 125 countries took part. Later that September, millions more marched in climate strikes across more than 160 countries, on all seven continents.</span>
+    She proved that age is no barrier to making a difference, and she inspired an entire generation of young people to use their voices.
+  </p>
+
+  <p>
+    <span class="highlight hl-ending"
+        data-cat="Structure → Ending"
+        data-cl="I concluded my writing by summarising the key points and leaving my reader with a final thought about why this person matters."
+        data-quote="Greta Thunberg's story reminds us that change does not always begin with the loudest voice in the room. Sometimes it begins with a quiet act of courage... her story teaches us that every action matters, and that no one is ever too young, or too small, to make a difference."
+        data-expl="This final paragraph is a model ending. It summarises the biography's key themes (courage, determination, making a difference), reflects on why Greta's story matters beyond her own life, and closes with a message for the reader. Notice how it echoes the title — 'no one is too small to make a difference' — creating a satisfying sense of completion. A strong ending doesn't just stop; it leaves the reader with something to carry with them.">Greta Thunberg's story reminds us that change does not always begin with the loudest voice in the room. Sometimes it begins with a quiet act of courage. From a single school strike to a global movement involving millions, Greta showed the world that bravery, determination, and a deep belief in what is right can create real change. Whether it is recycling, conserving energy, or simply learning more about our planet, her story teaches us that every action matters, and that no one is ever too young, or too small, to make a difference.</span>
+  </p>
+
+  <!-- GLOSSARY -->
+  <h2 class="sec-head">Glossary</h2>
+  <table class="gloss">
+    <tr><th>Word</th><th>Definition</th></tr>
+    <tr><td><b>Advocate</b></td><td>A person who speaks up and takes action to support a cause or idea they believe in.</td></tr>
+    <tr><td><b>Resilience</b></td><td>The ability to recover from difficulties and keep going, even when things are tough.</td></tr>
+    <tr><td><b>Neurodevelopmental</b></td><td>Relating to how the brain grows and develops, which can affect how a person thinks, learns, and communicates.</td></tr>
+    <tr><td><b>Vegan</b></td><td>A person who does not eat or use any animal products, including meat, dairy, and eggs.</td></tr>
+    <tr><td><b>Fossil fuels</b></td><td>Natural fuels such as coal, oil, and gas, formed over millions of years, which release harmful gases when burned.</td></tr>
+    <tr><td><b>Activism</b></td><td>The act of campaigning or taking action to bring about change in society or politics.</td></tr>
+  </table>
+</div>
+
+<!-- MODAL -->
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal">
+    <div class="modal-head">
+      <div style="flex:1; min-width:0;">
+        <div class="modal-badge" id="mBadge"></div>
+        <div class="modal-cl-label">Checklist Item</div>
+        <div class="modal-cl-text" id="mCl"></div>
+      </div>
+      <button class="modal-x" id="mClose" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-sec">
+        <div class="modal-sec-label">📝 From the Text</div>
+        <div class="modal-quote-box" id="mQuote"></div>
+      </div>
+      <div class="modal-sec">
+        <div class="modal-sec-label">💡 Why This Works</div>
+        <div class="modal-expl" id="mExpl"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const styles = {
+    'Structure → Lead':                         { bg:'#FEF9C3', color:'#92400E' },
+    'Structure → Transitions':                  { bg:'#DBEAFE', color:'#1E3A8A' },
+    'Structure → Ending':                       { bg:'#EDE9FE', color:'#4C1D95' },
+    'Structure → Organisation':                 { bg:'#DCFCE7', color:'#14532D' },
+    'Development → Elaboration: Facts & Dates': { bg:'#FFEDD5', color:'#7C2D12' },
+    'Development → Elaboration: Quotes':        { bg:'#FFE4E6', color:'#881337' },
+    'Development → Craft: Vocabulary':          { bg:'#CCFBF1', color:'#134E4A' },
+    'Development → Craft: Teaching Tone':       { bg:'#E0F2FE', color:'#0C4A6E' },
+    'Development → Craft: Figurative Language': { bg:'#FAE8FF', color:'#701A75' },
+    'Language Conventions → Grammar':           { bg:'#F1F5F9', color:'#1E293B' },
+  };
+
+  function getStyle(cat) {
+    return styles[cat] || { bg:'#E5E7EB', color:'#1F2937' };
+  }
+
+  document.querySelectorAll('.highlight').forEach(el => {
+    el.addEventListener('click', e => {
+      e.stopPropagation();
+      const cat  = el.dataset.cat  || '';
+      const cl   = el.dataset.cl   || '';
+      const q    = el.dataset.quote || '';
+      const expl = el.dataset.expl  || '';
+      const s    = getStyle(cat);
+
+      const badge = document.getElementById('mBadge');
+      badge.textContent = cat;
+      badge.style.background = s.bg;
+      badge.style.color = s.color;
+      badge.style.border = '1.5px solid ' + s.color + '66';
+
+      document.getElementById('mCl').textContent   = cl;
+      document.getElementById('mQuote').textContent = '\u201C' + q + '\u201D';
+      document.getElementById('mExpl').textContent  = expl;
+
+      document.getElementById('overlay').classList.add('open');
+    });
+  });
+
+  function closeModal() {
+    document.getElementById('overlay').classList.remove('open');
+  }
+
+  document.getElementById('overlay').addEventListener('click', e => {
+    if (e.target === document.getElementById('overlay')) closeModal();
+  });
+  document.getElementById('mClose').addEventListener('click', closeModal);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+</script>
+</body>
+</html>
